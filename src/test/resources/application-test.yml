@@ -1,0 +1,23 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  flyway:
+    enabled: true
+
+risk:
+  scoring:
+    review-threshold: 70
+    suspend-threshold: 90
+  cache:
+    rules-ttl-seconds: 300
+    score-ttl-seconds: 60
+    processed-event-ttl-seconds: 86400
+
+logging:
+  level:
+    com.riskengine: DEBUG
+    org.springframework.kafka: INFO
